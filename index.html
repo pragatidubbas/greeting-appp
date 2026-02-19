@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Modern Greeting App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app-root">
+      <div class="app-card">
+        <h1 class="app-title">Modern Greeting</h1>
+        <label for="name-input" class="input-label">enter your name here</label>
+        <input
+          id="name-input"
+          class="text-input"
+          type="text"
+          placeholder="Your name"
+          autocomplete="off"
+        />
+        <button id="greet-button" class="primary-button">greet</button>
+        <div id="greeting-output" class="greeting-text"></div>
+        <div id="animation-layer" class="animation-layer" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+*** End Patch

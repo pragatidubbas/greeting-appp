@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Greeting App – Test Runner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      body {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .test-panel {
+        width: min(700px, 100%);
+        padding: 16px 20px;
+        margin-inline: 16px;
+        border-radius: 16px;
+        background: rgba(5, 5, 15, 0.96);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65);
+        font-size: 0.9rem;
+      }
+
+      .test-panel h2 {
+        font-size: 1.15rem;
+        margin-bottom: 8px;
+      }
+
+      .test-log {
+        max-height: 260px;
+        overflow-y: auto;
+        margin-top: 8px;
+        padding-right: 2px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+          "Courier New", monospace;
+      }
+
+      .test-log-entry {
+        margin-bottom: 4px;
+      }
+
+      .test-log-entry.ok {
+        color: #1dd1a1;
+      }
+
+      .test-log-entry.fail {
+        color: #ff6b6b;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app-root">
+      <div class="app-card">
+        <h1 class="app-title">Modern Greeting (Test Harness)</h1>
+        <label for="name-input" class="input-label">enter your name here</label>
+        <input
+          id="name-input"
+          class="text-input"
+          type="text"
+          placeholder="Your name"
+          autocomplete="off"
+        />
+        <button id="greet-button" class="primary-button">greet</button>
+        <div id="greeting-output" class="greeting-text"></div>
+        <div id="animation-layer" class="animation-layer" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <section class="test-panel">
+      <h2>Automated Feature Tests</h2>
+      <div id="test-summary"></div>
+      <div id="test-log" class="test-log"></div>
+    </section>
+
+    <script src="./app.js"></script>
+    <script src="./tests.js"></script>
+  </body>
